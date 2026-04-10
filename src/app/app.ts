@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+// 1. Importa el componente del Navbar (ajusta la ruta según tu carpeta)
+import { NavBar } from './shared/nav-bar/nav-bar'; 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  // 2. Agrégalo aquí para que Angular lo reconozca en el HTML
+  imports: [RouterOutlet, NavBar], 
   templateUrl: './app.html',
-  styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('evaluacionp2');
-}
+export class App { }

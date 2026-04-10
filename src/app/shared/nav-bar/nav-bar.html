@@ -1,0 +1,23 @@
+<nav class="bg-stone-900 text-white p-4 flex justify-between items-center">
+  <div class="font-bold">HOLA<span class="text-blue-500">BIENVENIDO</span></div>
+
+  <div class="flex gap-4 items-center">
+    <a routerLink="/home" class="hover:text-stone-300">Inicio</a>
+    
+    <a routerLink="/staff" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+      Staff Futurama
+    </a>
+
+    @if (!authService.sesionIniciada()) {
+      <a routerLink="/login" class="bg-stone-700 px-3 py-1 rounded">Login</a>
+      <a routerLink="/register" class="bg-blue-600 px-3 py-1 rounded">Registro</a>
+    }
+
+    @if (authService.sesionIniciada()) {
+      <span class="text-stone-400 text-sm">Hola, {{ authService.usuarioLogueado()?.username }}</span>
+      <button (click)="authService.logout()" class="bg-red-700 px-3 py-1 rounded">
+        Cerrar Sesión
+      </button>
+    }
+  </div>
+</nav>

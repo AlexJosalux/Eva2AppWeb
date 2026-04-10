@@ -1,0 +1,18 @@
+<div class="flex flex-col items-center justify-center min-h-screen bg-stone-100 gap-6">
+  <h1 class="text-4xl font-bold text-stone-800">Panel de Evaluación</h1>
+  
+  <div class="flex gap-4">
+    <button routerLink="/login" class="px-6 py-2 bg-stone-600 text-white rounded shadow">
+      Ir a Login
+    </button>
+    <button routerLink="/register" class="px-6 py-2 bg-stone-500 text-white rounded shadow">
+      Registrarse
+    </button>
+    
+    @if (authService.estaAutenticado()) {
+      <button routerLink="/staff" class="px-6 py-2 bg-blue-600 text-white rounded shadow">
+        Acceder al Staff
+      </button>
+    }
+  </div>
+</div>
