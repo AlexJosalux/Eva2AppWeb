@@ -1,0 +1,76 @@
+.main-container {
+  padding: 30px 5%;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+.project-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.badge {
+  display: inline-block;
+  background: #00684a;
+  color: #00ed64;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* BARRA DE FILTROS */
+.toolbar {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+/* LA REJILLA (Esto es lo que falta en tu captura) */
+.dashboard-grid {
+  display: grid;
+  /* Esto crea 2 columnas si hay espacio, sino 1 */
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 20px;
+}
+
+.chart-wrapper {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-header {
+  padding: 10px 15px;
+  background: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Tamaño fijo para que MongoDB pueda dibujar el gráfico */
+.chart-container {
+  height: 400px; 
+  width: 100%;
+  padding: 10px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  background-color: #00ed64;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}

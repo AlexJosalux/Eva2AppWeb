@@ -10,7 +10,7 @@ export const authGuard: CanActivateFn = (route, state) => {
     return true; // Permite el paso
   } else {
     // Redirige al login si intenta entrar manualmente a /staff
-    router.navigate(['/home']); 
+    router.navigate(['/Login']); 
     return false;
   }
 };

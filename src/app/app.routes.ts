@@ -3,13 +3,9 @@ import { authGuard } from './guards/auth-guard';
 import { StaffComponent } from './shared/staff/staff';
 import { RegisterComponent } from './shared/register/register';
 import { LoginComponent } from './shared/login/login';
+import { HomeComponent } from './features/home/home';
 
 export const routes: Routes = [
-  { path: 'login', component: LoginComponent },
-  { path: 'register', component: RegisterComponent },
-  { path: 'staff', component: StaffComponent, canActivate: [authGuard] },
+  { path: 'Home', component: HomeComponent },
   
-  // 
-  { path: '', redirectTo: 'home', pathMatch: 'full' },
-  { path: '**', redirectTo: 'home' }
 ];
